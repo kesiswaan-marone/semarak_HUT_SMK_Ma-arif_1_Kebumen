@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FESTIVAL HUT SEKOLAH KE-45 | Portal Pendaftaran Lomba Resmi</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#0f294a',
+                            900: '#091a32',
+                            950: '#050f1e',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        .hero-pattern {
+            background-color: #091a32;
+            background-image: radial-gradient(rgba(245, 158, 11, 0.15) 1px, transparent 1px),
+                              radial-gradient(rgba(16, 185, 129, 0.1) 1px, #091a32 1px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-amber-500 selection:text-white">
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur-md border-b border-white/10 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20">
+                <!-- Logo & Brand -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-amber-400 to-orange-600 flex items-center justify-center text-navy-950 font-extrabold text-xl shadow-md">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <div>
+                        <span class="block font-extrabold text-base sm:text-lg tracking-tight leading-none text-white">GELORA HUT KE-45</span>
+                        <span class="text-xs text-amber-400 font-medium tracking-wider uppercase">SMA Negeri Nusantara</span>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                    <a href="#beranda" class="text-slate-200 hover:text-amber-400 transition">Beranda</a>
+                    <a href="#daftar-lomba" class="text-slate-200 hover:text-amber-400 transition">Cabang Lomba</a>
+                    <a href="#panduan" class="text-slate-200 hover:text-amber-400 transition">Alur Pendaftaran</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="beranda" class="hero-pattern relative overflow-hidden text-white pt-14 pb-20 sm:pt-20 sm:pb-28 border-b border-amber-500/20">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-amber-500/20 blur-[120px] rounded-full pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-emerald-500/10 blur-[100px] rounded-full pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <!-- Event Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-amber-400/30 text-amber-300 text-xs sm:text-sm font-semibold mb-6 backdrop-blur-sm">
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>DIES NATALIS & PERAYAAN HUT SEKOLAH KE-45</span>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                    Ukir Prestasi & Rayakan <br class="hidden sm:inline">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-500 to-orange-400">
+                        Semangat Juara Muda!
+                    </span>
+                </h1>
+
+                <!-- Subheadline -->
+                <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
+                    Pilih cabang lomba favoritmu di bawah ini dan lakukan pendaftaran langsung melalui Google Form resmi panitia yang terhubung ke database sekolah.
+                </p>
+
+                <!-- CTA Button -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+                    <a href="#daftar-lomba" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-navy-950 font-extrabold text-base shadow-lg shadow-amber-500/25 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                        <span>Pilih & Daftar Lomba</span>
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                </div>
+
+                <!-- Key Highlights -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto pt-6 border-t border-white/10">
+                    <div class="p-3 rounded-2xl bg-white/5 border border-white/10">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">5</div>
+                        <div class="text-xs sm:text-sm text-slate-300 font-medium">Cabang Lomba</div>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-white/5 border border-white/10">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400">Rp 25 Jt+</div>
+                        <div class="text-xs sm:text-sm text-slate-300 font-medium">Total Hadiah</div>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-white/5 border border-white/10">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-sky-400">15-20 Des</div>
+                        <div class="text-xs sm:text-sm text-slate-300 font-medium">Pelaksanaan</div>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-white/5 border border-white/10">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-rose-400">1-Klik</div>
+                        <div class="text-xs sm:text-sm text-slate-300 font-medium">Via Google Form</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DAFTAR LOMBA (CARD GRID DIRECT GOOGLE FORM) ==================== -->
+    <section id="daftar-lomba" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Notifikasi Toast jika link masih placeholder -->
+        <div id="toast-alert" class="hidden mb-8 p-4 rounded-2xl bg-amber-50 border border-amber-300 text-amber-900 text-sm flex items-center justify-between gap-4 shadow-sm">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-circle-info text-amber-600 text-lg"></i>
+                <span id="toast-message">Link Google Form/Drive masih menggunakan tautan contoh. Silakan ganti URL pada bagian konfigurasi script di dalam kode HTML.</span>
+            </div>
+            <button onclick="document.getElementById('toast-alert').classList.add('hidden')" class="text-amber-700 hover:text-amber-950 font-bold">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <div>
+                <span class="text-amber-600 font-bold text-sm uppercase tracking-wider">Portal Pendaftaran Resmi</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-1">Pilih Cabang Lomba</h2>
+            </div>
+            <!-- Filter Kategori -->
+            <div class="flex flex-wrap items-center gap-2">
+                <button onclick="filterCompetitions('Semua', this)" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-navy-900 text-white transition">Semua Lomba</button>
+                <button onclick="filterCompetitions('Tim', this)" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition">Kategori Tim</button>
+                <button onclick="filterCompetitions('Individu', this)" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition">Kategori Individu</button>
+            </div>
+        </div>
+
+        <!-- Grid Kartu Lomba -->
+        <div id="competitions-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+            <!-- Cards injected by JavaScript -->
+        </div>
+    </section>
+
+    <!-- ==================== ALUR PENDAFTARAN ==================== -->
+    <section id="panduan" class="py-16 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-amber-400 font-bold text-sm uppercase tracking-wider">Praktis & Cepat</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Cara Mendaftar Lomba</h2>
+                <p class="text-slate-300 text-sm mt-2">Setiap tombol pendaftaran terhubung langsung ke Google Form & Google Spreadsheet masing-masing koordinator lomba.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500 text-navy-950 font-extrabold flex items-center justify-center text-lg mb-4">1</div>
+                    <h3 class="font-bold text-lg mb-2">Pilih Cabang Lomba</h3>
+                    <p class="text-slate-400 text-sm">Baca informasi kuota, jadwal, dan biaya pendaftaran pada kartu lomba yang tersedia.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500 text-navy-950 font-extrabold flex items-center justify-center text-lg mb-4">2</div>
+                    <h3 class="font-bold text-lg mb-2">Klik Daftar (Google Form)</h3>
+                    <p class="text-slate-400 text-sm">Anda akan diarahkan ke halaman Google Form resmi untuk mengisi biodata & unggah berkas.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
+                    <div class="w-10 h-10 rounded-xl bg-sky-500 text-navy-950 font-extrabold flex items-center justify-center text-lg mb-4">3</div>
+                    <h3 class="font-bold text-lg mb-2">Konfirmasi Panitia</h3>
+                    <p class="text-slate-400 text-sm">Data otomatis masuk ke Spreadsheet panitia dan Anda akan diundang ke grup Technical Meeting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-navy-950 text-slate-400 py-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-3">
+                <div class="w-9 h-9 rounded-lg bg-amber-500 flex items-center justify-center text-navy-950 font-bold">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+                <div>
+                    <p class="text-white font-bold text-sm">PANITIA HUT KE-45 SMA NEGERI NUSANTARA</p>
+                    <p class="text-xs">Jl. Pendidikan No. 45, Kota Nusantara • Telp: (021) 555-0145</p>
+                </div>
+            </div>
+            <div class="text-xs text-center md:text-right">
+                <p>Portal Resmi Pendaftaran Lomba HUT Sekolah</p>
+                <p class="mt-1 text-slate-500">&copy; 2026 OSIS & MPK SMA Negeri Nusantara.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // 1. KONFIGURASI LINK GOOGLE DRIVE JUKNIS & GOOGLE FORM TIAP LOMBA
+        // Silakan ganti tautan di bawah ini dengan URL Google Drive & Google Form resmi Anda:
+        const JUKNIS_DRIVE_URL = "https://drive.google.com/drive/folders/ContohLinkJuknisLomba";
+
+        const competitionsData = [
+            {
+                id: "futsal-smp",
+                title: "Lomba Futsal antar SMP/MTs",
+                category: "Tim",
+                quota: "24 Tim SMP/MTs",
+                schedule: "15-17 Des 2026 • Lapangan Futsal",
+                fee: "Rp 150.000 / Tim",
+                icon: "fa-futbol",
+                color: "from-emerald-600 to-teal-700",
+                description: "Turnamen futsal antar pelajar SMP/MTs sederajat memperebutkan piala bergilir dan uang pembinaan.",
+                formUrl: "https://forms.gle/ContohLinkFormFutsal"
+            },
+            {
+                id: "voli-smp",
+                title: "Lomba Voli antar SMP/MTs",
+                category: "Tim",
+                quota: "16 Tim Putra / 16 Tim Putri",
+                schedule: "16-18 Des 2026 • Lapangan Voli",
+                fee: "Rp 125.000 / Tim",
+                icon: "fa-volleyball",
+                color: "from-orange-500 to-amber-600",
+                description: "Kompetisi bola voli beregu antar SMP/MTs dengan sistem gugur dan menjunjung tinggi sportivitas.",
+                formUrl: "https://forms.gle/ContohLinkFormVoli"
+            },
+            {
+                id: "mobile-legends-smp",
+                title: "Lomba Mobile Legends antar SMP/MTs",
+                category: "Tim",
+                quota: "32 Squad (5 Inti + 1 Cadangan)",
+                schedule: "17-18 Des 2026 • Aula Sekolah",
+                fee: "Rp 75.000 / Squad",
+                icon: "fa-gamepad",
+                color: "from-purple-600 to-fuchsia-700",
+                description: "Turnamen E-Sport Mobile Legends Bang Bang antar siswa SMP/MTs dengan sistem Draft Pick.",
+                formUrl: "https://forms.gle/ContohLinkFormMLBB"
+            },
+            {
+                id: "solo-vocal-smp",
+                title: "Lomba Solo Vocal antar SMP/MTs",
+                category: "Individu",
+                quota: "30 Peserta SMP/MTs",
+                schedule: "18 Des 2026 • Panggung Utama",
+                fee: "Rp 50.000 / Orang",
+                icon: "fa-microphone-lines",
+                color: "from-rose-500 to-pink-600",
+                description: "Ajang unjuk bakat olah vokal solo bagi pelajar SMP/MTs membawakan lagu pilihan panitia dan lagu bebas.",
+                formUrl: "https://forms.gle/ContohLinkFormSoloVocal"
+            },
+            {
+                id: "smart-marone-olympiade",
+                title: "Smart Marone Olympiade",
+                category: "Individu",
+                quota: "100 Peserta SMP/MTs",
+                schedule: "19 Des 2026 • Ruang CBT",
+                fee: "Rp 40.000 / Orang",
+                icon: "fa-brain",
+                color: "from-blue-600 to-indigo-700",
+                description: "Olimpiade akademik bergengsi menguji kemampuan Matematika, IPA, IPS, dan Pengetahuan Umum tingkat SMP/MTs.",
+                formUrl: "https://forms.gle/ContohLinkFormSmartMarone"
+            }
+        ];
+
+        // 2. INISIALISASI HALAMAN
+        document.addEventListener("DOMContentLoaded", () => {
+            renderCompetitions("Semua");
+        });
+
+        // 3. RENDER KARTU JUKNIS & KARTU LOMBA DENGAN TOMBOL DIRECT
+        function renderCompetitions(filterCategory) {
+            const grid = document.getElementById("competitions-grid");
+            grid.innerHTML = "";
+
+            // Render Kartu Juknis Lomba (selalu tampil di awal grid)
+            const juknisCard = document.createElement("div");
+            juknisCard.className = "bg-white rounded-3xl border-2 border-slate-300/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden group";
+            juknisCard.innerHTML = `
+                <div class="bg-gradient-to-r from-slate-800 to-navy-900 p-6 text-white relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-white/10 text-7xl transform group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <div class="flex items-center justify-between mb-3 relative z-10">
+                        <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-amber-400/20 text-amber-300 border border-amber-400/30 backdrop-blur-sm">
+                            <i class="fa-solid fa-file-pdf mr-1"></i> Panduan Resmi
+                        </span>
+                        <span class="text-xs font-bold bg-white/15 px-3 py-1 rounded-lg">Wajib Dibaca</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold relative z-10 leading-snug">Petunjuk Teknis (Juknis) Lomba</h3>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+                    <div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Dokumen resmi berisi ketentuan peserta, peraturan pertandingan, kriteria penilaian, dan berkas persyaratan tiap lomba.</p>
+                        <div class="space-y-2 text-xs font-medium text-slate-500 border-t border-slate-100 pt-4">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-brands fa-google-drive text-emerald-600 w-4"></i>
+                                <span>Penyimpanan: <strong class="text-slate-700">Google Drive Panitia</strong></span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-amber-600 w-4"></i>
+                                <span>Cakupan: <strong class="text-slate-700">Seluruh Cabang Lomba</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tombol Direct ke Google Drive Juknis -->
+                    <a href="${JUKNIS_DRIVE_URL}" target="_blank" rel="noopener noreferrer"
+                        onclick="handleJuknisClick(event)"
+                        class="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm transition-all shadow-sm flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-google-drive"></i>
+                        <span>Buka Juknis (Google Drive)</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
+                </div>
+            `;
+            grid.appendChild(juknisCard);
+
+            const filtered = filterCategory === "Semua" 
+                ? competitionsData 
+                : competitionsData.filter(c => c.category === filterCategory);
+
+            filtered.forEach(item => {
+                const isPlaceholder = item.formUrl.includes("ContohLinkForm");
+                const card = document.createElement("div");
+                card.className = "bg-white rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden group";
+                card.innerHTML = `
+                    <div class="bg-gradient-to-r ${item.color} p-6 text-white relative overflow-hidden">
+                        <div class="absolute -right-4 -bottom-4 text-white/10 text-7xl transform group-hover:scale-110 transition-transform">
+                            <i class="fa-solid ${item.icon}"></i>
+                        </div>
+                        <div class="flex items-center justify-between mb-3 relative z-10">
+                            <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-white/20 backdrop-blur-sm">
+                                <i class="fa-solid ${item.category === 'Tim' ? 'fa-users' : 'fa-user'} mr-1"></i> ${item.category}
+                            </span>
+                            <span class="text-xs font-bold bg-navy-950/40 px-3 py-1 rounded-lg">${item.fee}</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold relative z-10 leading-snug">${item.title}</h3>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+                        <div>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4">${item.description}</p>
+                            <div class="space-y-2 text-xs font-medium text-slate-500 border-t border-slate-100 pt-4">
+                                <div class="flex items-center gap-2">
+                                    <i class="fa-solid fa-user-check text-emerald-600 w-4"></i>
+                                    <span>Kuota: <strong class="text-slate-700">${item.quota}</strong></span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <i class="fa-regular fa-calendar-check text-amber-600 w-4"></i>
+                                    <span>Jadwal: <strong class="text-slate-700">${item.schedule}</strong></span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Tombol Direct ke Google Form -->
+                        <a href="${item.formUrl}" target="_blank" rel="noopener noreferrer"
+                            onclick="handleFormButtonClick(event, '${item.title}', ${isPlaceholder})"
+                            class="w-full py-3.5 px-4 rounded-xl bg-navy-900 hover:bg-amber-500 text-white hover:text-navy-950 font-extrabold text-sm transition-all shadow-sm flex items-center justify-center gap-2">
+                            <span>Daftar via Google Form</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Filter Tombol Kategori
+        function filterCompetitions(category, clickedBtn) {
+            document.querySelectorAll(".filter-btn").forEach(btn => {
+                btn.classList.remove("bg-navy-900", "text-white", "font-bold");
+                btn.classList.add("bg-white", "text-slate-600", "border", "border-slate-200");
+            });
+            clickedBtn.classList.remove("bg-white", "text-slate-600", "border", "border-slate-200");
+            clickedBtn.classList.add("bg-navy-900", "text-white", "font-bold");
+            renderCompetitions(category);
+        }
+
+        // Cegah buka tab kosong jika tautan contoh belum diganti di dalam kode
+        function handleFormButtonClick(event, title, isPlaceholder) {
+            if (isPlaceholder) {
+                event.preventDefault();
+                const toast = document.getElementById("toast-alert");
+                const msg = document.getElementById("toast-message");
+                msg.innerHTML = `Tautan Google Form untuk <b>${title}</b> masih menggunakan link contoh. Silakan ganti nilai <code>formUrl</code> di dalam kode HTML.`;
+                toast.classList.remove("hidden");
+                toast.scrollIntoView({ behavior: "smooth", block: "center" });
+            }
+        }
+
+        function handleJuknisClick(event) {
+            if (JUKNIS_DRIVE_URL.includes("ContohLinkJuknisLomba")) {
+                event.preventDefault();
+                const toast = document.getElementById("toast-alert");
+                const msg = document.getElementById("toast-message");
+                msg.innerHTML = `Tautan Google Drive <b>Juknis Lomba</b> masih menggunakan link contoh. Silakan ganti nilai <code>JUKNIS_DRIVE_URL</code> di dalam kode HTML.`;
+                toast.classList.remove("hidden");
+                toast.scrollIntoView({ behavior: "smooth", block: "center" });
+            }
+        }
+    </script>
+</body>
+</html>
